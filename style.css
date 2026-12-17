@@ -1,0 +1,160 @@
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+background: #101010;
+color: white;
+font-family: Arial, sans-serif;
+}
+header {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+padding: 25px 6%;
+background: #080808;
+}
+.logo {
+font-size: 26px;
+font-weight: bold;
+}
+.logo span {
+color: #ed3434;
+}
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 25px;
+}
+nav a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+}
+nav a:hover {
+color: #ed3434;
+}
+h1 {
+font-size: 65px;
+margin: 60px 5% 20px;
+line-height: 1.1;
+}
+h1 span {
+color: #ed3434;
+}
+p {
+line-height: 1.7;
+color: #cccccc;
+margin: 15px 5%;
+}
+.btn {
+display: inline-block;
+background: #ed3434;
+color: white;
+padding: 15px 25px;
+margin: 20px 5%;
+text-decoration: none;
+border-radius: 8px;
+}
+.btn:hover {
+background: #b82020;
+}
+.hero-image {
+text-align: center;
+padding: 30px;
+}
+.hero-image img {
+width: 90%;
+max-width: 550px;
+border-radius: 15px;
+}
+h2 {
+text-align: center;
+font-size: 35px;
+margin: 50px 0 15px;
+}
+.subtitle {
+text-align: center;
+}
+.menu-items {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+padding: 30px 5%;
+}
+.food-card {
+background: #202020;
+padding: 20px;
+border-radius: 15px;
+text-align: center;
+}
+.food-card img {
+width: 100%;
+border-radius: 12px;
+}
+.food-card h3 {
+margin: 15px 0;
+color: #ed3434;
+}
+@media (max-width: 768px) {
+header {
+flex-direction: column;
+gap: 20px;
+}
+nav {
+    justify-content: center;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+.menu-items {
+    grid-template-columns: 1fr;
+}
+}.contact {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.contact-info {
+    background: #202020;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 12px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 14px;
+    background: #252525;
+    border: 1px solid #555;
+    color: white;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.contact textarea {
+    min-height: 130px;
+}
+
+.contact button {
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#response {
+    margin: 15px 0;
+}
